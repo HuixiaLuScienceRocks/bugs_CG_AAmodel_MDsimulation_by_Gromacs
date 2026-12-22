@@ -176,4 +176,14 @@ usage: gmx_MMPBSA [-h] [-v] [--input-file-help] [--create_input [{gb,pb,rism,ala
 
 ### DONE!!!!
 ------------------------------------------------------------------------------------------------------------
+### Update on 22nd Dec. 2026
+
+#### To generate protein-certainIons.tpr from the system
+
+```gmx_mpi make_ndx -f step5_production.tpr -o index-new.ndx``` insert ```1 | 13 | 14``` to generate a new group **19** in the index-new.ndx file.
+
+```gmx_mpi convert-tpr -s step5_production.tpr -n index-new.ndx -o md.tpr``` select group **19**
+
+------------------------------------------------------------------------------------------------------------
+
 ### To be continued... ...
